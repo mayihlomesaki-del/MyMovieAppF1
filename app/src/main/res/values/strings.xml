@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="quot_string_formula_1">\"@string/Formula 1\"</string>
+</resources>
